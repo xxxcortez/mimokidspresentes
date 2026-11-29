@@ -1574,6 +1574,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v30",
+   "codigo": "V30",
+   "nome": "Vestido com estampa de laços",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços, tronco franzido e delicadas alças de amarrar.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Laranja",
+     "hex": "#cb8d68",
+     "fotos": [
+      "assets/produtos/v30-laranja-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

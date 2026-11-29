@@ -1724,6 +1724,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v36",
+   "codigo": "V36",
+   "nome": "Vestido com estampa de laços",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços e flores, alças com laço de amarração e babado franzido na barra.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#d2b1b5",
+     "fotos": [
+      "assets/produtos/v36-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

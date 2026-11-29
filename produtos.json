@@ -1849,6 +1849,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v39",
+   "codigo": "V39",
+   "nome": "Vestido com estampa de sorvetes",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa temática de sorvetes e frutas, cintura franzida e delicadas alças com babados que deixam o visual super gracioso.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#b47a78",
+     "fotos": [
+      "assets/produtos/v39-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

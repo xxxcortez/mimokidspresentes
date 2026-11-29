@@ -1549,6 +1549,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v29",
+   "codigo": "V29",
+   "nome": "Vestido com estampa de doces",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de desenhos de doces, corpete com franzidos e alças de amarrar cheias de charme.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#ba817f",
+     "fotos": [
+      "assets/produtos/v29-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

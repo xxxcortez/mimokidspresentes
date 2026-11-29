@@ -1824,6 +1824,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c32",
+   "codigo": "C32",
+   "nome": "Macaquinho com estampa de doces",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho com estampa temática de doces, franzido na cintura e mangas curtas franzidas que trazem puro encanto.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#c28d8c",
+     "fotos": [
+      "assets/produtos/c32-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

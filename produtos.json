@@ -1324,6 +1324,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v25",
+   "codigo": "V25",
+   "nome": "Vestido com estampa de gatinhos",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido gracioso com estampa de gatinhos, cintura franzida e babado na barra.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#b58c8d",
+     "fotos": [
+      "assets/produtos/v25-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

@@ -1424,6 +1424,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c28",
+   "codigo": "C28",
+   "nome": "Macaquinho com laços e corações",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho gracioso com estampa de laços e corações, alças com babados e um lindo babado franzido na cintura.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Laranja",
+     "hex": "#c58a68",
+     "fotos": [
+      "assets/produtos/c28-laranja-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

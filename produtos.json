@@ -1449,6 +1449,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c29",
+   "codigo": "C29",
+   "nome": "Macaquinho com babados na barra",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho com estampa de laços, flores e estrelas, complementado por franzidos na cintura e no decote e babados na barra.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#d05a7c",
+     "fotos": [
+      "assets/produtos/c29-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

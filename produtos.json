@@ -1249,6 +1249,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v22",
+   "codigo": "V22",
+   "nome": "Vestido com corpete franzido",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços e flores, corpete franzido e charmosas alças de amarração.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#bd8587",
+     "fotos": [
+      "assets/produtos/v22-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

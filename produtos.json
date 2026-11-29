@@ -1524,6 +1524,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v28",
+   "codigo": "V28",
+   "nome": "Vestido com estampa de gatinhos",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de gatinhos, corpete franzido e alças de amarrar cheias de charme.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Cinza",
+     "hex": "#b0bcaf",
+     "fotos": [
+      "assets/produtos/v28-cinza-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

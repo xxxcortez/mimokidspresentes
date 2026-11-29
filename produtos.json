@@ -1499,6 +1499,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v27",
+   "codigo": "V27",
+   "nome": "Vestido com alças de amarrar",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com busto com franzidos, alças de amarrar e barra com babado, trazendo um toque super gracioso.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#bf9894",
+     "fotos": [
+      "assets/produtos/v27-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

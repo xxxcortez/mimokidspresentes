@@ -1399,6 +1399,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v26",
+   "codigo": "V26",
+   "nome": "Vestido com estampa de cerejas",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com delicada estampa de cerejas, detalhe de busto franzido e graciosas alças de amarrar.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#c08387",
+     "fotos": [
+      "assets/produtos/v26-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

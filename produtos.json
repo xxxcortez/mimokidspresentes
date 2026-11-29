@@ -1474,6 +1474,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c30",
+   "codigo": "C30",
+   "nome": "Conjunto com estampa de cactos.",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Conjunto gracioso com estampa de cactos e bolinhas, alças com laços e barra franzida com babado.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Verde água",
+     "hex": "#8ea7a1",
+     "fotos": [
+      "assets/produtos/c30-verde-agua-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

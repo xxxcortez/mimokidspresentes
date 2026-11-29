@@ -1374,6 +1374,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c27",
+   "codigo": "C27",
+   "nome": "Macaquinho com estampa de gatinhos",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho com estampa de gatinhos e corações, trazendo franzido na cintura e delicados franzidos no decote e nas mangas.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Verde",
+     "hex": "#889582",
+     "fotos": [
+      "assets/produtos/c27-verde-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

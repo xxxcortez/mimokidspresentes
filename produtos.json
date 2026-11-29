@@ -1224,6 +1224,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v21",
+   "codigo": "V21",
+   "nome": "Vestido com ursos e morangos",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de rostos de urso e morangos, cintura e decote com franzidos e mangas curtas bufantes com barra franzida.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Vermelho",
+     "hex": "#b25d6d",
+     "fotos": [
+      "assets/produtos/v21-vermelho-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

@@ -1299,6 +1299,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v24",
+   "codigo": "V24",
+   "nome": "Vestido com alças de amarrar",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de frutas e doces, busto com franzidos e graciosas alças de amarrar.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Vermelho",
+     "hex": "#ac767b",
+     "fotos": [
+      "assets/produtos/v24-vermelho-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

@@ -1699,6 +1699,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v35",
+   "codigo": "V35",
+   "nome": "Vestido com amarração em laço",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de gatos e corações, alças com amarração em laço e barra com babado franzido que trazem um charme todo especial.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#9e9f85",
+     "fotos": [
+      "assets/produtos/v35-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

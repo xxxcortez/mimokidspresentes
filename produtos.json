@@ -1624,6 +1624,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v32",
+   "codigo": "V32",
+   "nome": "Vestido com alças de babados",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços e corações, alças com babados e um franzido delicado na cintura.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Laranja",
+     "hex": "#d69665",
+     "fotos": [
+      "assets/produtos/v32-laranja-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

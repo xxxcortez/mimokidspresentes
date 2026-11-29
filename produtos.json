@@ -1799,6 +1799,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c31",
+   "codigo": "C31",
+   "nome": "Macaquinho com laços e flores",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho com estampa com laços e flores, alças de amarrar e graciosos franzidos no decote e na cintura.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#bda096",
+     "fotos": [
+      "assets/produtos/c31-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

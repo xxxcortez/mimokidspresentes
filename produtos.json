@@ -1199,6 +1199,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v20",
+   "codigo": "V20",
+   "nome": "Vestido com ursos e morangos",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de ursos e morangos, franzidos no decote, mangas e cintura e um charmoso babado na barra.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#b6606e",
+     "fotos": [
+      "assets/produtos/v20-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1 E M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

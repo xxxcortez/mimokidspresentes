@@ -1349,6 +1349,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c26",
+   "codigo": "C26",
+   "nome": "Macaquinho com estampa de laços",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Esse macaquinho traz estampa de laços, flores e estrelas, além de mangas curtas e acabamento com franzidos na cintura e no decote.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#d23e68",
+     "fotos": [
+      "assets/produtos/c26-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

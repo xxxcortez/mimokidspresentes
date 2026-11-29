@@ -1599,6 +1599,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v31",
+   "codigo": "V31",
+   "nome": "Vestido com laços vermelhos",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços vermelhos, franzido no decote e na cintura e babado na barra.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Vermelho",
+     "hex": "#af6a65",
+     "fotos": [
+      "assets/produtos/v31-vermelho-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

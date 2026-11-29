@@ -1274,6 +1274,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v23",
+   "codigo": "V23",
+   "nome": "Vestido com laços vermelhos",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços vermelhos, corpete com franzidos e graciosas alças de amarrar.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#c08c86",
+     "fotos": [
+      "assets/produtos/v23-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

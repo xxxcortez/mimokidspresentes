@@ -1674,6 +1674,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v34",
+   "codigo": "V34",
+   "nome": "Vestido com alças de laço",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços, flores e estrelas, detalhe charmoso de alças com laço e babado na barra.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#d43e6e",
+     "fotos": [
+      "assets/produtos/v34-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

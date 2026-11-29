@@ -1649,6 +1649,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v33",
+   "codigo": "V33",
+   "nome": "Vestido com cintura franzida",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido delicado com estampa de laços e flores, cintura franzida e babado na barra.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#b9938c",
+     "fotos": [
+      "assets/produtos/v33-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

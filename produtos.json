@@ -1749,6 +1749,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v37",
+   "codigo": "V37",
+   "nome": "Vestido com estampa de laços",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços e corações, alças com amarração e barra com babado, pura fofura.",
+   "criado": "2026-11-29",
+   "cores": [
+    {
+     "nome": "Bege",
+     "hex": "#dba98f",
+     "fotos": [
+      "assets/produtos/v37-bege-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

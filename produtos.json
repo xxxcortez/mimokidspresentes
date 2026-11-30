@@ -1874,6 +1874,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c33",
+   "codigo": "C33",
+   "nome": "Conjunto com estampa de gatinhos",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Conjunto gracioso com estampa de gatinhos e morangos, destacando alças com babados e um delicado babado na barra.",
+   "criado": "2026-11-30",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#c4396f",
+     "fotos": [
+      "assets/produtos/c33-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

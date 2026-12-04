@@ -1974,6 +1974,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c35",
+   "codigo": "C35",
+   "nome": "Macaquinho com estampa de gatinhos",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho com estampa de gatinhos e corações, alças de amarrar e franzido na cintura que traz um charme todo especial.",
+   "criado": "2026-12-04",
+   "cores": [
+    {
+     "nome": "Cinza",
+     "hex": "#98a08e",
+     "fotos": [
+      "assets/produtos/c35-cinza-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

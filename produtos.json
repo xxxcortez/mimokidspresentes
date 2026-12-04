@@ -1899,6 +1899,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c34",
+   "codigo": "C34",
+   "nome": "Macaquinho com estampa de cerejas",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho com estampa de cerejas, mangas com babados e barras das pernas franzidas que trazem puro charme à peça.",
+   "criado": "2026-12-04",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#bc666a",
+     "fotos": [
+      "assets/produtos/c34-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

@@ -1924,6 +1924,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v40",
+   "codigo": "V40",
+   "nome": "Vestido com gatos e arco-íris",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa com gatos e arco-íris, alças com babados e cintura franzida, compondo um visual muito gracioso.",
+   "criado": "2026-12-04",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#bc4364",
+     "fotos": [
+      "assets/produtos/v40-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

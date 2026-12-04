@@ -1949,6 +1949,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v41",
+   "codigo": "V41",
+   "nome": "Vestido com babados nas alças",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços e flores, cintura franzida e delicados babados nas alças.",
+   "criado": "2026-12-04",
+   "cores": [
+    {
+     "nome": "Bege",
+     "hex": "#cab3ab",
+     "fotos": [
+      "assets/produtos/v41-bege-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

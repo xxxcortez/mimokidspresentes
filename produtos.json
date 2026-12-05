@@ -2124,6 +2124,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v43",
+   "codigo": "V43",
+   "nome": "Vestido com gatinhos e corações",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de gatinhos e corações, franzido na cintura e acabamento com babado na barra, cheio de encanto.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#9ca493",
+     "fotos": [
+      "assets/produtos/v43-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

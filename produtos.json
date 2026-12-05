@@ -2199,6 +2199,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c40",
+   "codigo": "C40",
+   "nome": "Macaquinho com laços e corações",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho com estampa de laços e corações, mangas com babados e detalhe de barra franzida com babado.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#be97b8",
+     "fotos": [
+      "assets/produtos/c40-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "M"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

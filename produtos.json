@@ -2349,6 +2349,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "b03",
+   "codigo": "B03",
+   "nome": "Blusa com alças de babados",
+   "categoria": "Blusas e bodies",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Blusa em tom azul-claro com alças com babados e barra franzida em camadas, um mimo cheio de charme.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Cinza",
+     "hex": "#969ea7",
+     "fotos": [
+      "assets/produtos/b03-cinza-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

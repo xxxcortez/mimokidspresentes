@@ -2224,6 +2224,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c41",
+   "codigo": "C41",
+   "nome": "Conjunto na cor vermelha",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Conjunto na cor vermelha destacando alças com babados e barra franzida, cheio de charme e delicadeza.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Vermelho",
+     "hex": "#ac1725",
+     "fotos": [
+      "assets/produtos/c41-vermelho-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

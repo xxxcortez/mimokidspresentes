@@ -2024,6 +2024,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c37",
+   "codigo": "C37",
+   "nome": "Macaquinho com alças de amarrar",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho com estampa de laços e flores, franzidos no busto e na cintura e alças de amarrar, uma peça cheia de charme.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#b88992",
+     "fotos": [
+      "assets/produtos/c37-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

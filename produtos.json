@@ -2324,6 +2324,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c44",
+   "codigo": "C44",
+   "nome": "Conjunto com alças com babados",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Conjunto delicado com alças com babados, cintura franzida e detalhe de babado na barra que encanta por onde passa.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Azul",
+     "hex": "#8296ac",
+     "fotos": [
+      "assets/produtos/c44-azul-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

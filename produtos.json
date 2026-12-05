@@ -2099,6 +2099,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c39",
+   "codigo": "C39",
+   "nome": "Macaquinho com estampa de laços",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho delicado com estampa de laços, mangas curtas franzidas e franzido na cintura, reunindo detalhes graciosos em cada pedaço.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#ba939a",
+     "fotos": [
+      "assets/produtos/c39-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

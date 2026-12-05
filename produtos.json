@@ -2274,6 +2274,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c42",
+   "codigo": "C42",
+   "nome": "Macaquinho com babados nas alças",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho na cor rosa com babados nas alças e gracioso babado franzido na cintura.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#b32a60",
+     "fotos": [
+      "assets/produtos/c42-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

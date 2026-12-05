@@ -2249,6 +2249,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v46",
+   "codigo": "V46",
+   "nome": "Vestido com alças de babados",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido na cor vermelha com cintura franzida e alças com babados, reunindo puro charme em cada detalhe.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Vermelho",
+     "hex": "#ac2432",
+     "fotos": [
+      "assets/produtos/v46-vermelho-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

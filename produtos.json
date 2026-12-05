@@ -2174,6 +2174,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v45",
+   "codigo": "V45",
+   "nome": "Vestido com estampa de doces",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa colorida de doces, franzido na cintura e babado na barra.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#c08a8a",
+     "fotos": [
+      "assets/produtos/v45-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

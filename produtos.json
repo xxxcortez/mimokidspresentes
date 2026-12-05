@@ -2299,6 +2299,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c43",
+   "codigo": "C43",
+   "nome": "Macaquinho rosa com babados",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho na cor rosa com alças com babados e cintura franzida, trazendo um visual delicado e adorável.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#c64d7c",
+     "fotos": [
+      "assets/produtos/c43-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

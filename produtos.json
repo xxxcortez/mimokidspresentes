@@ -1999,6 +1999,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c36",
+   "codigo": "C36",
+   "nome": "Macaquinho com cintura franzida",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho gracioso com estampa de laços e flores, cintura franzida e mangas curtas franzidas.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#b6848e",
+     "fotos": [
+      "assets/produtos/c36-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

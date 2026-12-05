@@ -2149,6 +2149,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v44",
+   "codigo": "V44",
+   "nome": "Vestido com laços e flores",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido com estampa de laços e flores, detalhe franzido na cintura e no decote e acabamento com babado na barra.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Estampado",
+     "hex": "#c19da5",
+     "fotos": [
+      "assets/produtos/v44-estampado-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

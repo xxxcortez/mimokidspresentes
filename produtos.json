@@ -2049,6 +2049,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c38",
+   "codigo": "C38",
+   "nome": "Macaquinho com estampa de cerejas",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Macaquinho com estampa de cerejas, delicados detalhes franzidos e alças de amarrar cheias de charme.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Vermelho",
+     "hex": "#be5d63",
+     "fotos": [
+      "assets/produtos/c38-vermelho-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

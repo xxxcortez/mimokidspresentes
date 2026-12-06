@@ -2399,6 +2399,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c45",
+   "codigo": "C45",
+   "nome": "Conjunto lilás",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Conjunto na cor lilás com delicadas alças com babados e barra com peplum.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Lilás",
+     "hex": "#9c7da0",
+     "fotos": [
+      "assets/produtos/c45-lilas-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

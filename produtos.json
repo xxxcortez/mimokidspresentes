@@ -2499,6 +2499,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v49",
+   "codigo": "V49",
+   "nome": "Vestido verde",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido verde com cintura franzida e alças com babados, perfeito para compor um visual encantador.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Verde",
+     "hex": "#69aa94",
+     "fotos": [
+      "assets/produtos/v49-verde-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

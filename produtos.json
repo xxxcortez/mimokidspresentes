@@ -2524,6 +2524,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c48",
+   "codigo": "C48",
+   "nome": "Conjunto com alças com babados",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Conjunto encantador com decote quadrado, alças com babados e barra com babado franzido para compor um visual muito especial.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#d47796",
+     "fotos": [
+      "assets/produtos/c48-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

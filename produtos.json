@@ -2474,6 +2474,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c47",
+   "codigo": "C47",
+   "nome": "Conjunto com babados nas alças",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Conjunto na cor verde-claro com charmosos babados nas alças e detalhe de babado na cintura.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Verde",
+     "hex": "#80b098",
+     "fotos": [
+      "assets/produtos/c47-verde-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

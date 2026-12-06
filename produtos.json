@@ -2424,6 +2424,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v48",
+   "codigo": "V48",
+   "nome": "Vestido amarelo",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido amarelo com graciosos babados nas alças e franzido na cintura.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Laranja",
+     "hex": "#c7a663",
+     "fotos": [
+      "assets/produtos/v48-laranja-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

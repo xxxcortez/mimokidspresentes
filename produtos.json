@@ -2449,6 +2449,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "c46",
+   "codigo": "C46",
+   "nome": "Conjunto amarelo com babados",
+   "categoria": "Conjuntos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Conjunto na cor amarela com delicadas alças com babados e barra franzida em babado.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Amarelo",
+     "hex": "#d7b855",
+     "fotos": [
+      "assets/produtos/c46-amarelo-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }

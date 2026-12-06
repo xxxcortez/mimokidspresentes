@@ -2374,6 +2374,31 @@
      "esgotados": []
     }
    ]
+  },
+  {
+   "id": "v47",
+   "codigo": "V47",
+   "nome": "Vestido lilás",
+   "categoria": "Vestidos",
+   "genero": null,
+   "publico": null,
+   "preco": 39.0,
+   "promo": null,
+   "descricao": "Vestido na cor lilás com alças com babados e franzido na cintura para compor uma produção adorável.",
+   "criado": "2026-12-05",
+   "cores": [
+    {
+     "nome": "Rosa",
+     "hex": "#9c779b",
+     "fotos": [
+      "assets/produtos/v47-rosa-1.jpg"
+     ],
+     "tamanhos": [
+      "1"
+     ],
+     "esgotados": []
+    }
+   ]
   }
  ]
 }
